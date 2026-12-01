@@ -1,6 +1,5 @@
 # E-Commerce Product Delivery Prediction
 
-![Banner](https://globalskylogistics.com/wp-content/uploads/2018/04/THE-CHANGING-NATURE-OF-E-COMMERCE-DELIVERY.jpg)
 
 ## Project Overview
 This project predicts whether products ordered from an international e-commerce company selling electronics will reach customers on time. Beyond binary classification, the analysis explores logistical variables, product attributes, and customer behavior patterns to uncover the primary drivers behind shipment delays.[cite: 1, 20]
